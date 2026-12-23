@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://abko.github.io/cubesolve-site/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abko.github.io/cubesolve-site/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://abko.github.io/cubesolve-site/nl/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abko.github.io/cubesolve-site/"/>
+    <image:image><image:loc>https://abko.github.io/cubesolve-site/img/cubesolve-iphone-ipad-cube-solver.jpg</image:loc></image:image>
+    <image:image><image:loc>https://abko.github.io/cubesolve-site/img/cubesolve-scan-cube-with-camera.jpg</image:loc></image:image>
+    <image:image><image:loc>https://abko.github.io/cubesolve-site/img/cubesolve-3d-cube-solution-moves.jpg</image:loc></image:image>
+    <image:image><image:loc>https://abko.github.io/cubesolve-site/img/cubesolve-step-by-step-cross-f2l-oll-pll.jpg</image:loc></image:image>
+    <image:image><image:loc>https://abko.github.io/cubesolve-site/img/cubesolve-practice-hints-own-cube.jpg</image:loc></image:image>
+    <image:image><image:loc>https://abko.github.io/cubesolve-site/img/cubesolve-oll-pll-cases-flashcards.jpg</image:loc></image:image>
+    <image:image><image:loc>https://abko.github.io/cubesolve-site/img/cubesolve-mac-follow-cube-with-camera.jpg</image:loc></image:image>
+    <image:image><image:loc>https://abko.github.io/cubesolve-site/img/og-en.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://abko.github.io/cubesolve-site/nl/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abko.github.io/cubesolve-site/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://abko.github.io/cubesolve-site/nl/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abko.github.io/cubesolve-site/"/>
+    <image:image><image:loc>https://abko.github.io/cubesolve-site/img/nl/cubesolve-iphone-ipad-cube-solver.jpg</image:loc></image:image>
+    <image:image><image:loc>https://abko.github.io/cubesolve-site/img/nl/cubesolve-scan-cube-with-camera.jpg</image:loc></image:image>
+    <image:image><image:loc>https://abko.github.io/cubesolve-site/img/nl/cubesolve-3d-cube-solution-moves.jpg</image:loc></image:image>
+    <image:image><image:loc>https://abko.github.io/cubesolve-site/img/nl/cubesolve-step-by-step-cross-f2l-oll-pll.jpg</image:loc></image:image>
+    <image:image><image:loc>https://abko.github.io/cubesolve-site/img/nl/cubesolve-practice-hints-own-cube.jpg</image:loc></image:image>
+    <image:image><image:loc>https://abko.github.io/cubesolve-site/img/nl/cubesolve-oll-pll-cases-flashcards.jpg</image:loc></image:image>
+    <image:image><image:loc>https://abko.github.io/cubesolve-site/img/nl/cubesolve-mac-follow-cube-with-camera.jpg</image:loc></image:image>
+    <image:image><image:loc>https://abko.github.io/cubesolve-site/img/og-nl.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://abko.github.io/cubesolve-site/support/</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://abko.github.io/cubesolve-site/privacy/</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+</urlset>

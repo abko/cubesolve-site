@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CubeSolve – 3x3-kubus oplossen met de camera, en zelf leren oplossen: kruis, F2L, OLL en PLL</title>
+<meta name="description" content="CubeSolve leest je 3x3-kubus met de camera, laat hem in 3D zien en speelt de zetten af waarmee hij wordt opgelost. Daarna leer je zelf een kubus oplossen, met de methode die je kiest: de beginnersmethode, of CFOP met kruis, F2L, OLL en PLL, in twee keer of volledig. Voor iPhone, iPad en Mac.">
+<link rel="canonical" href="https://abko.github.io/cubesolve-site/nl/">
+<link rel="alternate" hreflang="en" href="https://abko.github.io/cubesolve-site/">
+<link rel="alternate" hreflang="nl" href="https://abko.github.io/cubesolve-site/nl/">
+<link rel="alternate" hreflang="x-default" href="https://abko.github.io/cubesolve-site/">
+<meta name="theme-color" content="#1d6fe0">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="nl_NL">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:site_name" content="CubeSolve">
+<meta property="og:title" content="CubeSolve – scan je kubus, los hem op en leer de methode">
+<meta property="og:description" content="CubeSolve leest je 3x3-kubus met de camera, laat hem in 3D zien en speelt de zetten af waarmee hij wordt opgelost. Daarna leer je zelf een kubus oplossen, met de methode die je kiest: de beginnersmethode, of CFOP met kruis, F2L, OLL en PLL, in twee keer of volledig. Voor iPhone, iPad en Mac.">
+<meta property="og:url" content="https://abko.github.io/cubesolve-site/nl/">
+<meta property="og:image" content="https://abko.github.io/cubesolve-site/img/og-nl.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Het icoon en de naam van CubeSolve naast een iPhone met een gehusselde kubus in 3D, waarop de volgende zet is getekend.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://abko.github.io/cubesolve-site/img/og-nl.jpg">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../frame.css">
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MobileApplication",
+      "@id": "https://abko.github.io/cubesolve-site/#app",
+      "name": "CubeSolve: Scan & Solve",
+      "description": "CubeSolve leest je 3x3-kubus met de camera, laat hem in 3D zien en speelt de zetten af waarmee hij wordt opgelost. Daarna leer je zelf een kubus oplossen, met de methode die je kiest: de beginnersmethode, of CFOP met kruis, F2L, OLL en PLL, in twee keer of volledig. Voor iPhone, iPad en Mac.",
+      "operatingSystem": "iOS 27, iPadOS 27, macOS 27",
+      "applicationCategory": "EducationalApplication",
+      "inLanguage": "nl",
+      "url": "https://abko.github.io/cubesolve-site/nl/",
+      "image": "https://abko.github.io/cubesolve-site/icon.png",
+      "featureList": [
+        "Scan een 3x3-kubus met de camera",
+        "De kubus in 3D",
+        "De kortste oplossing, zet voor zet",
+        "Een methode naar keuze, stap voor stap: de beginnersmethode, CFOP in twee keer (kruis, F2L, 2-look OLL, 2-look PLL) of volledige CFOP",
+        "Oefenen op je eigen kubus, met hints",
+        "Elk geval van de laatste laag in je methode, met flitskaarten",
+        "Op de Mac volgt de camera je zetten",
+        "In het Nederlands en het Engels"
+      ],
+      "screenshot": [
+        {
+          "@type": "ImageObject",
+          "url": "https://abko.github.io/cubesolve-site/img/nl/cubesolve-3d-cube-solution-moves.jpg",
+          "caption": "Een gescande kubus in 3D, waarop de volgende zet is getekend"
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://abko.github.io/cubesolve-site/img/nl/cubesolve-step-by-step-cross-f2l-oll-pll.jpg",
+          "caption": "De oplossing in de fasen die mensen leren"
+        }
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "EUR"
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Abko Wijma"
+      },
+      "isPartOf": {
+        "@id": "https://abko.github.io/cubesolve-site/#website"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "nl",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Welke kubussen leest de app?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "De gewone 3x3-kubus met de zes gebruikelijke kleuren: wit, geel, rood, oranje, groen en blauw. Kubussen met en zonder zwarte lijnen tussen de stickers werken allebei. Andere formaten en andere kleuren worden niet ondersteund."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Moet ik de kleuren intypen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nee. Je laat de zes kanten aan de camera zien, in welke volgorde je maar wilt en hoe je de kubus ook vasthoudt, en de app leest ze. Een kant die niet duidelijk te lezen was, vraagt de app nog een keer te zien."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "De scan schiet niet op. Wat helpt?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Houd de kubus met een hoek naar de camera, zodat er twee of drie kanten in beeld zijn, en draai hem langzaam. Licht van voren helpt. Een lamp achter de kubus of een felle weerspiegeling op een kant helpt niet. Houd de kubus bij een Mac op ongeveer een armlengte van de camera."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Welke methode leert de app je?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Je kiest uit drie. De beginnersmethode: laag voor laag, en vier algoritmen om te kennen. CFOP in twee keer, wat de meeste mensen daarna leren: het witte kruis, de eerste twee lagen in vier paren (F2L), en bij de laatste laag de gele kant en de plekken elk in twee keer (2-look OLL en 2-look PLL), zestien gevallen in totaal. En volledige CFOP, met alle 57 OLL-gevallen en 21 PLL-gevallen. De onderdelen kun je mengen. De app begint met CFOP in twee keer. Een andere methode kies je onder 'Methode'."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kost de app iets?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Scannen, de kubus in 3D, de kortste oplossing en de eerste les kosten niets. De trainer heet Pro: je kunt alles 14 dagen proberen, en er wordt niets in rekening gebracht als de proefperiode eindigt. Daarna betaal je een klein bedrag per maand, dat je op elk moment kunt opzeggen, of je koopt Pro één keer, voorgoed. Wat je ook kiest, Pro geldt op je iPhone, iPad en Mac."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "In welke talen is de app?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nederlands en Engels. De app volgt de taal van je iPhone, iPad of Mac."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body class="home">
+<!-- shared header: scripts/site.swift --frame -->
+<header class="site-header"><div>
+  <a class="brand" href="../nl/"><img src="../apple-touch-icon.png" alt="Icoon van CubeSolve" width="40" height="40"><span><strong>CubeSolve</strong><small>iPhone · iPad · Mac</small></span></a>
+  <nav aria-label="Pagina's">
+    <a href="../nl/" aria-current="page">Home</a>
+    <a href="../support/#nl">Hulp</a>
+    <a href="../privacy/#nl">Privacy</a>
+    <a href="../" hreflang="en" lang="en">English</a>
+    <a class="tip" href="https://ko-fi.com/appwinkel" rel="noopener" aria-label="Trakteer op koffie">☕ <span>Trakteer op </span>koffie</a>
+  </nav>
+</div></header>
+<!-- end of shared header -->
+<main>
+<h1>Scan je kubus, los hem op en leer het zelf</h1>
+<p class="lead">Laat je 3x3-kubus aan de camera zien. CubeSolve leest hem, laat hem in 3D zien en speelt de zetten af waarmee hij wordt opgelost. Daarna leer je op je eigen kubus de methode die je kiest: de beginnersmethode, laag voor laag, of CFOP, in twee keer of volledig.</p>
+
+<figure class="hero"><img src="../img/nl/cubesolve-iphone-ipad-cube-solver.jpg" alt="De app CubeSolve op een iPhone en een iPad: een gehusselde kubus in 3D, waarop de volgende zet is getekend." width="1800" height="1000"></figure>
+
+<section class="soon" aria-labelledby="download">
+  <h2 id="download">Binnenkort in de App Store</h2>
+  <p>Voor iPhone en iPad met iOS 27 of nieuwer, en Mac met macOS 27 of nieuwer.</p>
+</section>
+
+<section class="feature" aria-labelledby="scan">
+  <div>
+    <h2 id="scan">Scan hem door hem te laten zien</h2>
+    <p>Houd de kubus voor de camera en laat de zes kanten zien, in welke volgorde je maar wilt en hoe je hem ook vasthoudt. Je hoeft nergens op te drukken en niets uit te lijnen: het raster dat op de kubus is getekend, is wat de app ziet, en elke kant die is gelezen krijgt een vinkje.</p><p>De app vergelijkt de stickers met elkaar in plaats van naar vaste kleuren te zoeken. Lamplicht en schaduw zijn dus geen probleem. Je voert niets met de hand in.</p>
+  </div>
+  <figure><img src="../img/nl/cubesolve-scan-cube-with-camera.jpg" alt="Het scanscherm: een kubus met een raster over de kant die in beeld is, en zes vakjes die laten zien welke kanten zijn gelezen." width="440" height="956" loading="lazy"><figcaption>Een scan die zich vult, kant voor kant</figcaption></figure>
+</section>
+
+<section class="feature flip" aria-labelledby="solve">
+  <div>
+    <h2 id="solve">Bekijk hem in 3D en zie hoe hij wordt opgelost</h2>
+    <p>Je kubus verschijnt in 3D, om te draaien en van alle kanten te bekijken. De kortste oplossing, ongeveer twintig zetten, wordt zet voor zet afgespeeld, met pijlen op de kubus. Stap vooruit, stap terug, of laat de oplossing afspelen.</p>
+  </div>
+  <figure><img src="../img/nl/cubesolve-3d-cube-solution-moves.jpg" alt="Een gehusselde kubus in 3D met een pijl die de volgende draai aangeeft, boven de lijst met zetten." width="440" height="956" loading="lazy"><figcaption>De volgende zet, getekend op de kubus</figcaption></figure>
+</section>
+
+<section class="feature" aria-labelledby="method">
+  <div>
+    <h2 id="method">Stap voor stap, zoals mensen het leren</h2>
+    <p>Dezelfde kubus, opgelost met de methode die je kiest. De app begint met CFOP in twee keer: het witte kruis, de eerste twee lagen in vier paren (F2L), en dan bij de laatste laag de gele kant en de plekken elk in twee keer (2-look OLL en 2-look PLL). Je kunt ook de beginnersmethode kiezen, laag voor laag, volledige CFOP, of een eigen methode uit hun onderdelen. Elk deel heeft een naam en zegt waar het voor dient, en de stukjes waar het om gaat vallen op.</p>
+  </div>
+  <figure><img src="../img/nl/cubesolve-step-by-step-cross-f2l-oll-pll.jpg" alt="Het oplosscherm in 'Stap voor stap': het deel 'Eerste twee lagen, paar 1', met de zetten en waar ze voor dienen." width="440" height="956" loading="lazy"><figcaption>Elk deel met zijn naam en zijn doel</figcaption></figure>
+</section>
+
+<section class="feature flip" aria-labelledby="practice">
+  <div>
+    <h2 id="practice">Oefen op je eigen kubus</h2>
+    <p>Nu doe je het zelf. De zetten blijven verborgen tot je erom vraagt: eerst welke stukjes, dan wat je moet doen, dan de zetten zelf. Is een deel klaar, dan controleert de camera je kubus en zegt de app hoe ver je bent.</p><p>Korte lessen voor elke fase van je methode brengen je van het witte kruis tot de laatste randen.</p>
+  </div>
+  <figure><img src="../img/nl/cubesolve-practice-hints-own-cube.jpg" alt="Het oplosscherm in 'Oefenen': de zetten zijn verborgen, met knoppen voor een hint, een controle met de camera en het volgende deel." width="440" height="956" loading="lazy"><figcaption>Hints alleen als je erom vraagt</figcaption></figure>
+</section>
+
+<section class="feature" aria-labelledby="cases">
+  <div>
+    <h2 id="cases">De laatste laag, geval voor geval</h2>
+    <p>De gevallen van de laatste laag in je methode (zestien bij CFOP in twee keer, 57 en 21 bij volledige CFOP), elk met zijn plaatje, op een eigen kubus, met het algoritme deel voor deel. Flitskaarten vragen welk geval je ziet, en de app houdt bij welke gevallen je kent.</p>
+  </div>
+  <figure><img src="../img/nl/cubesolve-oll-pll-cases-flashcards.jpg" alt="De lijst met gevallen van de laatste laag, elk met een klein plaatje van de bovenkant van de kubus en zijn naam." width="440" height="956" loading="lazy"><figcaption>Hier CFOP in twee keer: zestien gevallen, en een overzicht van wat je kent</figcaption></figure>
+</section>
+
+<section class="feature wide" aria-labelledby="mac">
+  <div>
+    <h2 id="mac">Op de Mac kijkt CubeSolve mee</h2>
+    <p>Houd je kubus voor de camera van de Mac en doe de zetten: de kubus op het scherm draait mee met die van jou, zonder dat je ergens op hoeft te drukken. Een draai die niet de volgende stap is, wordt gemeld, samen met de draai waarmee je hem terugdraait. Je kunt de camera van de Mac zelf gebruiken, het beeld van je bureau, of je iPhone als camera, en in een schemerige kamer het scherm de kubus laten verlichten.</p>
+  </div>
+  <figure><img src="../img/nl/cubesolve-mac-follow-cube-with-camera.jpg" alt="De Mac-app volgt een kubus: de kubus in 3D waarop de volgende zet is getekend, met rechtsboven het beeld van de camera." width="1800" height="1125" loading="lazy"><figcaption>Rechtsboven het beeld van de camera, en de kubus die meedraait</figcaption></figure>
+</section>
+
+<section aria-labelledby="how">
+  <h2 id="how">Zo werkt het</h2>
+  <ol>
+    <li>Tik op <strong>Scan</strong> en laat de zes kanten van je kubus aan de camera zien.</li>
+    <li>Bekijk je kubus in 3D en tik op <strong>Los op</strong> om de kortste oplossing te zien.</li>
+    <li>Kies <strong>Stap voor stap</strong> om te zien hoe hij wordt opgelost zoals mensen het leren, of <strong>Oefenen</strong> om het zelf te doen, met hints.</li>
+    <li>Open <strong>Leer de methode</strong> om je methode te kiezen, en voor de lessen, de gevallen en de flitskaarten die erbij horen.</li>
+  </ol>
+</section>
+
+<section aria-labelledby="privacy">
+  <h2 id="privacy">Privacy</h2>
+  <p>Geen account, geen reclame, geen tracking. De beelden van de camera worden op je apparaat gelezen en verlaten het nooit. Lees het <a href="../privacy/#nl">privacybeleid</a>.</p>
+</section>
+
+<section aria-labelledby="faq">
+  <h2 id="faq">Veelgestelde vragen</h2>
+  <dl>
+  <dt>Welke kubussen leest de app?</dt>
+  <dd>De gewone 3x3-kubus met de zes gebruikelijke kleuren: wit, geel, rood, oranje, groen en blauw. Kubussen met en zonder zwarte lijnen tussen de stickers werken allebei. Andere formaten en andere kleuren worden niet ondersteund.</dd>
+  <dt>Moet ik de kleuren intypen?</dt>
+  <dd>Nee. Je laat de zes kanten aan de camera zien, in welke volgorde je maar wilt en hoe je de kubus ook vasthoudt, en de app leest ze. Een kant die niet duidelijk te lezen was, vraagt de app nog een keer te zien.</dd>
+  <dt>De scan schiet niet op. Wat helpt?</dt>
+  <dd>Houd de kubus met een hoek naar de camera, zodat er twee of drie kanten in beeld zijn, en draai hem langzaam. Licht van voren helpt. Een lamp achter de kubus of een felle weerspiegeling op een kant helpt niet. Houd de kubus bij een Mac op ongeveer een armlengte van de camera.</dd>
+  <dt>Welke methode leert de app je?</dt>
+  <dd>Je kiest uit drie. De beginnersmethode: laag voor laag, en vier algoritmen om te kennen. CFOP in twee keer, wat de meeste mensen daarna leren: het witte kruis, de eerste twee lagen in vier paren (F2L), en bij de laatste laag de gele kant en de plekken elk in twee keer (2-look OLL en 2-look PLL), zestien gevallen in totaal. En volledige CFOP, met alle 57 OLL-gevallen en 21 PLL-gevallen. De onderdelen kun je mengen. De app begint met CFOP in twee keer. Een andere methode kies je onder 'Methode'.</dd>
+  <dt>Kost de app iets?</dt>
+  <dd>Scannen, de kubus in 3D, de kortste oplossing en de eerste les kosten niets. De trainer heet Pro: je kunt alles 14 dagen proberen, en er wordt niets in rekening gebracht als de proefperiode eindigt. Daarna betaal je een klein bedrag per maand, dat je op elk moment kunt opzeggen, of je koopt Pro één keer, voorgoed. Wat je ook kiest, Pro geldt op je iPhone, iPad en Mac.</dd>
+  <dt>In welke talen is de app?</dt>
+  <dd>Nederlands en Engels. De app volgt de taal van je iPhone, iPad of Mac.</dd>
+</dl>
+  <p>Een andere vraag? Kijk op de <a href="../support/#nl">hulppagina</a>.</p>
+</section>
+</main>
+<!-- shared footer: scripts/site.swift --frame -->
+<footer class="site-footer"><div>
+  <h2>Andere apps</h2>
+  <ul>
+    <li><a href="https://abko.github.io/chargers-site/" hreflang="nl"><img src="https://abko.github.io/chargers-site/apple-touch-icon.png" alt="Icoon van Available chargers" width="44" height="44" loading="lazy"><span><strong>Available chargers</strong>Zie live welke laadpaal vrij is, met de prijs per kWh.</span></a></li>
+    <li><a href="https://abko.github.io/moonlightning-site/nl/" hreflang="nl"><img src="https://abko.github.io/moonlightning-site/apple-touch-icon.png" alt="Icoon van MoonLightning" width="44" height="44" loading="lazy"><span><strong>MoonLightning</strong>Een afstandsbediening voor je MoonLight-lampen.</span></a></li>
+    <li><a href="https://abko.github.io/wristrider-site/nl/" hreflang="nl"><img src="https://abko.github.io/wristrider-site/apple-touch-icon.png" alt="Icoon van Wrist Rider" width="44" height="44" loading="lazy"><span><strong>Wrist Rider</strong>Je GPX-route op je pols tijdens het mountainbiken.</span></a></li>
+  </ul>
+  <p>© 2026 Abko Wijma · <a href="mailto:appwinkel@icloud.com">appwinkel@icloud.com</a></p>
+</div></footer>
+<!-- end of shared footer -->
+</body>
+</html>

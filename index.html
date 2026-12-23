@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CubeSolve – 3x3 cube solver with camera scan, and a trainer for cross, F2L, OLL and PLL</title>
+<meta name="description" content="CubeSolve reads your 3x3 puzzle cube through the camera, shows it in 3D and plays the moves that solve it. Then it teaches you the method you choose: the beginner's, or CFOP with cross, F2L, OLL and PLL, in two looks or in full. For iPhone, iPad and Mac.">
+<link rel="canonical" href="https://abko.github.io/cubesolve-site/">
+<link rel="alternate" hreflang="en" href="https://abko.github.io/cubesolve-site/">
+<link rel="alternate" hreflang="nl" href="https://abko.github.io/cubesolve-site/nl/">
+<link rel="alternate" hreflang="x-default" href="https://abko.github.io/cubesolve-site/">
+<meta name="theme-color" content="#1d6fe0">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="nl_NL">
+<meta property="og:site_name" content="CubeSolve">
+<meta property="og:title" content="CubeSolve – scan your cube, solve it, learn the method">
+<meta property="og:description" content="CubeSolve reads your 3x3 puzzle cube through the camera, shows it in 3D and plays the moves that solve it. Then it teaches you the method you choose: the beginner's, or CFOP with cross, F2L, OLL and PLL, in two looks or in full. For iPhone, iPad and Mac.">
+<meta property="og:url" content="https://abko.github.io/cubesolve-site/">
+<meta property="og:image" content="https://abko.github.io/cubesolve-site/img/og-en.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The CubeSolve icon and name beside an iPhone that shows a scrambled cube in 3D with the next move drawn on it.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://abko.github.io/cubesolve-site/img/og-en.jpg">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="frame.css">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://abko.github.io/cubesolve-site/#website",
+      "name": "CubeSolve",
+      "url": "https://abko.github.io/cubesolve-site/",
+      "inLanguage": [
+        "en",
+        "nl"
+      ]
+    },
+    {
+      "@type": "MobileApplication",
+      "@id": "https://abko.github.io/cubesolve-site/#app",
+      "name": "CubeSolve: Scan & Solve",
+      "description": "CubeSolve reads your 3x3 puzzle cube through the camera, shows it in 3D and plays the moves that solve it. Then it teaches you the method you choose: the beginner's, or CFOP with cross, F2L, OLL and PLL, in two looks or in full. For iPhone, iPad and Mac.",
+      "operatingSystem": "iOS 27, iPadOS 27, macOS 27",
+      "applicationCategory": "EducationalApplication",
+      "inLanguage": "en",
+      "url": "https://abko.github.io/cubesolve-site/",
+      "image": "https://abko.github.io/cubesolve-site/icon.png",
+      "featureList": [
+        "Scan a 3x3 cube with the camera",
+        "The cube in 3D",
+        "The shortest solution, move by move",
+        "A method of your choice, step by step: the beginner's, CFOP in two looks (cross, F2L, 2-look OLL, 2-look PLL) or CFOP in full",
+        "Practice on your own cube with hints",
+        "Every last-layer case of your method, with flashcards",
+        "On the Mac, the camera follows your moves",
+        "In English and Dutch"
+      ],
+      "screenshot": [
+        {
+          "@type": "ImageObject",
+          "url": "https://abko.github.io/cubesolve-site/img/cubesolve-3d-cube-solution-moves.jpg",
+          "caption": "A scanned cube in 3D with the next move drawn on it"
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://abko.github.io/cubesolve-site/img/cubesolve-step-by-step-cross-f2l-oll-pll.jpg",
+          "caption": "The solution in the stages people learn"
+        }
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "EUR"
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Abko Wijma"
+      },
+      "isPartOf": {
+        "@id": "https://abko.github.io/cubesolve-site/#website"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Which cubes does it read?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The ordinary 3x3 cube with the six usual colours: white, yellow, red, orange, green and blue. Cubes with and without black lines between the stickers both work. Other sizes and other colour sets are not supported."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I have to type in the colours?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. You show the six sides to the camera, in any order and any way up, and the app reads them. A side it could not read clearly it asks to see again."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "The scan does not get on. What helps?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hold the cube with a corner towards the camera, so that two or three sides are in view, and turn it slowly. Light from the front helps; a lamp behind the cube or strong glare on a side does not. On a Mac, bring the cube to about arm's length from the camera."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which method does it teach?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Your choice of three. The beginner's method: a layer at a time, and four algorithms to know. CFOP in two looks, which most people learn next: the white cross, the first two layers in four pairs (F2L), and the last layer in two looks each (2-look OLL and 2-look PLL), sixteen cases in all. And CFOP in full, with all 57 OLL and 21 PLL cases. Their parts can be mixed. The app starts with CFOP in two looks; choose another under Method."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does the app cost anything?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Scanning, the cube in 3D, the shortest solution and the first lesson cost nothing. The trainer is called Pro: you can try all of it for 14 days, and nothing is charged when the trial ends. After that you pay a little each month, which you can end at any time, or buy Pro once for good. Either way it covers your iPhone, iPad and Mac."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which languages is the app in?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "English and Dutch. The app follows the language of your iPhone, iPad or Mac."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body class="home">
+<!-- shared header: scripts/site.swift --frame -->
+<header class="site-header"><div>
+  <a class="brand" href="./"><img src="apple-touch-icon.png" alt="App icon of CubeSolve" width="40" height="40"><span><strong>CubeSolve</strong><small>iPhone · iPad · Mac</small></span></a>
+  <nav aria-label="Pages">
+    <a href="./" aria-current="page">Home</a>
+    <a href="support/">Help</a>
+    <a href="privacy/">Privacy</a>
+    <a href="nl/" hreflang="nl" lang="nl">Nederlands</a>
+    <a class="tip" href="https://ko-fi.com/appwinkel" rel="noopener" aria-label="Buy me a coffee">☕ <span>Buy me a </span>coffee</a>
+  </nav>
+</div></header>
+<!-- end of shared header -->
+<main>
+<h1>Scan your cube, solve it, and learn how</h1>
+<p class="lead">Show your 3x3 cube to the camera and CubeSolve reads it, shows it in 3D and plays the moves that solve it. Then it teaches you the method you choose, on your own cube: the beginner's, a layer at a time, or CFOP, in two looks or in full.</p>
+
+<figure class="hero"><img src="img/cubesolve-iphone-ipad-cube-solver.jpg" alt="The CubeSolve app on an iPhone and an iPad: a scrambled cube in 3D with the next move drawn on it." width="1800" height="1000"></figure>
+
+<section class="soon" aria-labelledby="download">
+  <h2 id="download">Coming soon to the App Store</h2>
+  <p>For iPhone and iPad with iOS 27 or later, and Mac with macOS 27 or later.</p>
+</section>
+
+<section class="feature" aria-labelledby="scan">
+  <div>
+    <h2 id="scan">Scan it by showing it</h2>
+    <p>Hold the cube up to the camera and show its six sides, in any order and any way up. There is no button to press and nothing to line up: the grid drawn on the cube is what the app sees, and each side that is in gets a tick.</p><p>The app compares the stickers with each other instead of looking for fixed colours, so lamp light and shade are fine. Nothing is put in by hand.</p>
+  </div>
+  <figure><img src="img/cubesolve-scan-cube-with-camera.jpg" alt="The scan screen: a cube with a grid drawn over the side in view, and six squares showing which sides are in." width="440" height="956" loading="lazy"><figcaption>A scan filling in, side by side</figcaption></figure>
+</section>
+
+<section class="feature flip" aria-labelledby="solve">
+  <div>
+    <h2 id="solve">See it in 3D and watch it solved</h2>
+    <p>Your cube appears in 3D, to turn and look at from every side. Its shortest solution, about twenty moves, plays one move at a time with arrows on the cube. Step forward, step back, or let it play.</p>
+  </div>
+  <figure><img src="img/cubesolve-3d-cube-solution-moves.jpg" alt="A scrambled cube in 3D with an arrow showing the next turn, above the list of moves." width="440" height="956" loading="lazy"><figcaption>The next move, drawn on the cube</figcaption></figure>
+</section>
+
+<section class="feature" aria-labelledby="method">
+  <div>
+    <h2 id="method">Step by step, the way people learn it</h2>
+    <p>The same cube, solved with the method you choose. The app starts with CFOP in two looks: the white cross, the first two layers in four pairs (F2L), then the last layer in two looks each (2-look OLL and 2-look PLL). You can also take the beginner's method, a layer at a time, CFOP in full, or a mix of their parts. Every stretch has a name and says what it is for, and the pieces it is about stand out.</p>
+  </div>
+  <figure><img src="img/cubesolve-step-by-step-cross-f2l-oll-pll.jpg" alt="The solve screen in Step by Step: the stretch First two layers, pair 1, with its moves and what they are for." width="440" height="956" loading="lazy"><figcaption>Each stretch with its name and purpose</figcaption></figure>
+</section>
+
+<section class="feature flip" aria-labelledby="practice">
+  <div>
+    <h2 id="practice">Practice on your own cube</h2>
+    <p>Now you do it. The moves stay hidden until you ask: first which pieces, then what to do, then the moves themselves. When a stretch is done, the camera checks your cube and tells you how far you are.</p><p>Short lessons for every stage of your method take you from the white cross to the last edges.</p>
+  </div>
+  <figure><img src="img/cubesolve-practice-hints-own-cube.jpg" alt="The solve screen in Practice: the moves are hidden, with buttons for a hint, a check by camera and the next stretch." width="440" height="956" loading="lazy"><figcaption>Hints only when you ask</figcaption></figure>
+</section>
+
+<section class="feature" aria-labelledby="cases">
+  <div>
+    <h2 id="cases">The last layer, case by case</h2>
+    <p>The cases of the last layer in your method (sixteen in two looks, 57 and 21 in full), each with its picture, on a cube of its own, with its algorithm part by part. Flashcards ask which case you see, and the app keeps track of the ones you know.</p>
+  </div>
+  <figure><img src="img/cubesolve-oll-pll-cases-flashcards.jpg" alt="The list of last-layer cases, each with a small picture of the top of the cube and its name." width="440" height="956" loading="lazy"><figcaption>Here CFOP in two looks: sixteen cases, and a record of what you know</figcaption></figure>
+</section>
+
+<section class="feature wide" aria-labelledby="mac">
+  <div>
+    <h2 id="mac">On the Mac, it watches along</h2>
+    <p>Hold your cube in front of the Mac's camera and make the moves: the cube on screen turns along with yours, with no button to press. A turn that is not the next step is pointed out, with the turn that takes it back. You can use the Mac's own camera, its view of your desk, or your iPhone as the camera, and let the screen light the cube in a dim room.</p>
+  </div>
+  <figure><img src="img/cubesolve-mac-follow-cube-with-camera.jpg" alt="The Mac app following a cube: the cube in 3D with the next move drawn on it, and the camera's picture of the cube at the top right." width="1800" height="1125" loading="lazy"><figcaption>The camera's picture at the top right, the cube turning along</figcaption></figure>
+</section>
+
+<section aria-labelledby="how">
+  <h2 id="how">How it works</h2>
+  <ol>
+    <li>Tap <strong>Scan</strong> and show the six sides of your cube to the camera.</li>
+    <li>Look at your cube in 3D and tap <strong>Solve</strong> to see its shortest solution.</li>
+    <li>Choose <strong>Step by Step</strong> to see it solved the way people learn it, or <strong>Practice</strong> to do it yourself with hints.</li>
+    <li>Open <strong>Learn the Method</strong> to choose your method, and for its lessons, cases and flashcards.</li>
+  </ol>
+</section>
+
+<section aria-labelledby="privacy">
+  <h2 id="privacy">Privacy</h2>
+  <p>No account, no ads, no tracking. The camera's pictures are read on your device and never leave it. Read the <a href="privacy/">privacy policy</a>.</p>
+</section>
+
+<section aria-labelledby="faq">
+  <h2 id="faq">Frequently asked questions</h2>
+  <dl>
+  <dt>Which cubes does it read?</dt>
+  <dd>The ordinary 3x3 cube with the six usual colours: white, yellow, red, orange, green and blue. Cubes with and without black lines between the stickers both work. Other sizes and other colour sets are not supported.</dd>
+  <dt>Do I have to type in the colours?</dt>
+  <dd>No. You show the six sides to the camera, in any order and any way up, and the app reads them. A side it could not read clearly it asks to see again.</dd>
+  <dt>The scan does not get on. What helps?</dt>
+  <dd>Hold the cube with a corner towards the camera, so that two or three sides are in view, and turn it slowly. Light from the front helps; a lamp behind the cube or strong glare on a side does not. On a Mac, bring the cube to about arm&#x27;s length from the camera.</dd>
+  <dt>Which method does it teach?</dt>
+  <dd>Your choice of three. The beginner's method: a layer at a time, and four algorithms to know. CFOP in two looks, which most people learn next: the white cross, the first two layers in four pairs (F2L), and the last layer in two looks each (2-look OLL and 2-look PLL), sixteen cases in all. And CFOP in full, with all 57 OLL and 21 PLL cases. Their parts can be mixed. The app starts with CFOP in two looks; choose another under Method.</dd>
+  <dt>Does the app cost anything?</dt>
+  <dd>Scanning, the cube in 3D, the shortest solution and the first lesson cost nothing. The trainer is called Pro: you can try all of it for 14 days, and nothing is charged when the trial ends. After that you pay a little each month, which you can end at any time, or buy Pro once for good. Either way it covers your iPhone, iPad and Mac.</dd>
+  <dt>Which languages is the app in?</dt>
+  <dd>English and Dutch. The app follows the language of your iPhone, iPad or Mac.</dd>
+</dl>
+  <p>Another question? See the <a href="support/">help page</a>.</p>
+</section>
+</main>
+<!-- shared footer: scripts/site.swift --frame -->
+<footer class="site-footer"><div>
+  <h2>Other apps</h2>
+  <ul>
+    <li><a href="https://abko.github.io/chargers-site/en/" hreflang="en"><img src="https://abko.github.io/chargers-site/apple-touch-icon.png" alt="App icon of Available chargers" width="44" height="44" loading="lazy"><span><strong>Available chargers</strong>See live which EV charger in the Netherlands is free.</span></a></li>
+    <li><a href="https://abko.github.io/moonlightning-site/" hreflang="en"><img src="https://abko.github.io/moonlightning-site/apple-touch-icon.png" alt="App icon of MoonLightning" width="44" height="44" loading="lazy"><span><strong>MoonLightning</strong>A remote for your MoonLight lights.</span></a></li>
+    <li><a href="https://abko.github.io/wristrider-site/" hreflang="en"><img src="https://abko.github.io/wristrider-site/apple-touch-icon.png" alt="App icon of Wrist Rider" width="44" height="44" loading="lazy"><span><strong>Wrist Rider</strong>Your GPX route on your wrist while mountain biking.</span></a></li>
+  </ul>
+  <p>© 2026 Abko Wijma · <a href="mailto:appwinkel@icloud.com">appwinkel@icloud.com</a></p>
+</div></footer>
+<!-- end of shared footer -->
+</body>
+</html>
