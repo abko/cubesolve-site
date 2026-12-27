@@ -30,11 +30,17 @@
 <!-- shared header: scripts/site.swift --frame -->
 <header class="site-header"><div>
   <a class="brand" href="../"><img src="../apple-touch-icon.png" alt="App icon of CubeSolve" width="40" height="40"><span><strong>CubeSolve</strong><small>iPhone · iPad · Mac</small></span></a>
-  <nav aria-label="Pages">
+  <nav aria-label="Pages" lang="en" data-language="en">
     <a href="../">Home</a>
-    <a href="../support/" aria-current="page">Help</a>
-    <a href="../privacy/">Privacy</a>
+    <a href="../support/#en" aria-current="page">Help</a>
+    <a href="../privacy/#en">Privacy</a>
     <a href="#nl" lang="nl">Nederlands</a>
+  </nav>
+  <nav aria-label="Pagina's" lang="nl" data-language="nl" hidden>
+    <a href="../nl/">Home</a>
+    <a href="../support/#nl" aria-current="page">Hulp</a>
+    <a href="../privacy/#nl">Privacy</a>
+    <a href="#en" lang="en">English</a>
   </nav>
 </div></header>
 <!-- end of shared header -->
@@ -118,7 +124,7 @@
 </div>
 </main>
 <!-- shared footer: scripts/site.swift --frame -->
-<footer class="site-footer"><div>
+<footer class="site-footer" lang="en" data-language="en"><div>
   <h2>Other apps</h2>
   <ul>
     <li><a href="https://abko.github.io/chargers-site/en/" hreflang="en"><img src="https://abko.github.io/chargers-site/apple-touch-icon.png" alt="App icon of Available chargers" width="44" height="44" loading="lazy"><span><strong>Available chargers</strong>See live which EV charger in the Netherlands is free.</span></a></li>
@@ -127,6 +133,45 @@
   </ul>
   <p>© 2026 Abko Wijma · <a href="mailto:appwinkel@icloud.com">appwinkel@icloud.com</a></p>
 </div></footer>
+<footer class="site-footer" lang="nl" data-language="nl" hidden><div>
+  <h2>Andere apps</h2>
+  <ul>
+    <li><a href="https://abko.github.io/chargers-site/" hreflang="nl"><img src="https://abko.github.io/chargers-site/apple-touch-icon.png" alt="Icoon van Available chargers" width="44" height="44" loading="lazy"><span><strong>Available chargers</strong>Zie live welke laadpaal vrij is, met de prijs per kWh.</span></a></li>
+    <li><a href="https://abko.github.io/moonlightning-site/nl/" hreflang="nl"><img src="https://abko.github.io/moonlightning-site/apple-touch-icon.png" alt="Icoon van MoonLightning" width="44" height="44" loading="lazy"><span><strong>MoonLightning</strong>Een afstandsbediening voor je MoonLight-lampen.</span></a></li>
+    <li><a href="https://abko.github.io/wristrider-site/nl/" hreflang="nl"><img src="https://abko.github.io/wristrider-site/apple-touch-icon.png" alt="Icoon van Wrist Rider" width="44" height="44" loading="lazy"><span><strong>Wrist Rider</strong>Je GPX-route op je pols tijdens het mountainbiken.</span></a></li>
+  </ul>
+  <p>© 2026 Abko Wijma · <a href="mailto:appwinkel@icloud.com">appwinkel@icloud.com</a></p>
+</div></footer>
+<script>
+(function () {
+  var first = "en", second = "nl", main = document.querySelector("main");
+  var mark = main && main.querySelector('h2[id="' + second + '"]');
+  var parts = main ? [].slice.call(main.children) : [], at = parts.indexOf(mark);
+  if (at < 0) return;
+  function show() {
+    var named = location.hash.slice(1), wanted = first;
+    if (named === first || named === second) {
+      wanted = named;
+    } else {
+      var spoken = navigator.languages || [navigator.language || ""];
+      for (var i = 0; i < spoken.length; i++) {
+        var code = String(spoken[i]).toLowerCase().split("-")[0];
+        if (code === first || code === second) { wanted = code; break; }
+      }
+    }
+    parts.forEach(function (part, i) {
+      part.hidden = (i >= at) !== (wanted === second) || (i === at - 1 && part.tagName === "HR");
+    });
+    [].forEach.call(document.querySelectorAll("[data-language]"), function (part) {
+      part.hidden = part.getAttribute("data-language") !== wanted;
+    });
+    document.documentElement.lang = wanted;
+    if (named === wanted) window.scrollTo(0, 0);
+  }
+  window.addEventListener("hashchange", show);
+  show();
+})();
+</script>
 <!-- end of shared footer -->
 </body>
 </html>

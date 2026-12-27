@@ -2,6 +2,7 @@
    copies this into the site as frame.css; change it in ~/xcode-standards only. The colours come
    from the site's own style.css. */
 [id] { scroll-margin-top: 6rem; }
+[hidden] { display: none !important; }   /* the language a two-language page is not showing */
 .site-header { position: sticky; top: 0; z-index: 10; background: var(--bg); border-bottom: 1px solid var(--card); }
 .site-header > div { max-width: 54rem; margin: 0 auto; padding: .6rem 1.25rem; display: flex; flex-wrap: wrap; align-items: center; gap: .4rem 1.2rem; }
 .site-header .brand { display: flex; align-items: center; gap: .6rem; margin-right: auto; color: inherit; text-decoration: none; line-height: 1.25; }
